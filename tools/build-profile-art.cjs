@@ -24,9 +24,8 @@ async function main() {
   h+=text(64,334,25,'Identity, policy and infrastructure automation',muted,'Arial, sans-serif');
   h+=text(64,371,25,'across AWS, Azure and Google Cloud.',muted,'Arial, sans-serif');
   h+='<path d="M64 413H1376" stroke="#33454e"/>';
-  h+=text(64,458,22,'CISSP',teal,face,700);
-  h+=text(185,458,21,'Cloud Security Architect',white);
-  h+=text(1376,458,20,'IDENTITY  /  POLICY  /  AUTOMATION',muted,face,400,'text-anchor="end" letter-spacing="1.5"');
+  h+=text(64,458,21,'CISSP   /   AWS SOLUTIONS ARCHITECT   /   AZURE ADMINISTRATOR',teal,face,700,'letter-spacing="1" xml:space="preserve"');
+  h+=text(1376,458,21,'Cloud Security Architect',white,face,400,'text-anchor="end"');
   // The diagram echoes the policy boundary in the featured agent gateway.
   h+='<g transform="translate(1075 139)"><rect width="301" height="221" rx="12" fill="#172d37" stroke="#3e5c64"/><path d="M38 116H263" stroke="#50777b" stroke-width="2"/>';
   for (const [i,label] of ['IDENTITY','POLICY','ACTION'].entries()) {
@@ -36,8 +35,8 @@ async function main() {
     h+=text(x,176,14,label,muted,'Arial, sans-serif',400,'text-anchor="middle" letter-spacing="1"');
   }
   h+=text(25,38,15,'EXPLICIT TRUST BOUNDARIES',teal,'Arial, sans-serif',400,'letter-spacing="1"')+'</g>';
-  await save('header',svg(1440,500,'Jermaine Ragsdale — CISSP, Cloud Security Architect. Cloud and AI security, identity, policy and infrastructure automation across AWS, Azure and Google Cloud.',h));
-  let m=`<rect width="700" height="690" rx="20" fill="${navy}"/><path d="M40 67H660" stroke="#33454e"/><path d="M40 67H160" stroke="${teal}" stroke-width="4"/>`;
+  await save('header',svg(1440,500,'Jermaine Ragsdale — Cloud Security Architect. CISSP, AWS Certified Solutions Architect, Microsoft Certified Azure Administrator. Cloud and AI security, identity, policy and infrastructure automation across AWS, Azure and Google Cloud.',h));
+  let m=`<rect width="700" height="730" rx="20" fill="${navy}"/><path d="M40 67H660" stroke="#33454e"/><path d="M40 67H160" stroke="${teal}" stroke-width="4"/>`;
   m+=text(40,43,22,'J / R',white,face,700);
   m+=text(660,43,18,'ATLANTA  /  REMOTE',muted,face,400,'text-anchor="end" letter-spacing="1"');
   m+=text(40,125,23,'CLOUD + AI SECURITY',teal,'Arial, sans-serif',700,'letter-spacing="3"');
@@ -48,9 +47,9 @@ async function main() {
   m+=text(40,500,26,'Identity, policy and infrastructure automation.',muted,'Arial, sans-serif');
   m+=text(40,540,26,'AWS / Azure / Google Cloud',muted,'Arial, sans-serif');
   m+='<path d="M40 586H660" stroke="#33454e"/>';
-  m+=text(40,638,27,'CISSP',teal,face,700);
-  m+=text(660,638,26,'Cloud Security Architect',white,face,400,'text-anchor="end"');
-  await save('header-mobile',svg(700,690,'Jermaine Ragsdale — CISSP, Cloud Security Architect. Cloud and AI security across AWS, Azure and Google Cloud.',m));
+  m+=text(40,634,26,'Cloud Security Architect',white);
+  m+=text(40,684,19,'CISSP  /  AWS SOLUTIONS ARCHITECT  /  AZURE ADMINISTRATOR',teal,face,700,'letter-spacing="0.5" xml:space="preserve"');
+  await save('header-mobile',svg(700,730,'Jermaine Ragsdale — Cloud Security Architect. CISSP, AWS Certified Solutions Architect, Microsoft Certified Azure Administrator. Cloud and AI security across AWS, Azure and Google Cloud.',m));
   const cards=[
     ['agent-gateway','01','AGENT SECURITY','Agent Tool Gateway',['A policy boundary between AI agents','and the tools they can invoke.'],'PYTHON  /  POLICY ENFORCEMENT'],
     ['vertex-guardrails','02','GOOGLE CLOUD + AI','Vertex AI Guardrails',['Model access, workload identity,','network boundaries and audit controls.'],'TERRAFORM  /  GCP  /  AI CONTROLS'],
