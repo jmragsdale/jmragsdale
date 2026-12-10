@@ -35,7 +35,7 @@ async function main() {
     h+=text(x,176,14,label,muted,'Arial, sans-serif',400,'text-anchor="middle" letter-spacing="1"');
   }
   h+=text(25,38,15,'EXPLICIT TRUST BOUNDARIES',teal,'Arial, sans-serif',400,'letter-spacing="1"')+'</g>';
-  await save('header',svg(1440,500,'Jermaine Ragsdale — Cloud Security Architect. CISSP, AWS Certified Solutions Architect, Microsoft Certified Azure Administrator. Cloud and AI security, identity, policy and infrastructure automation across AWS, Azure and Google Cloud.',h));
+  await save('header-v2',svg(1440,500,'Jermaine Ragsdale — Cloud Security Architect. CISSP, AWS Certified Solutions Architect, Microsoft Certified Azure Administrator. Cloud and AI security, identity, policy and infrastructure automation across AWS, Azure and Google Cloud.',h));
   let m=`<rect width="700" height="730" rx="20" fill="${navy}"/><path d="M40 67H660" stroke="#33454e"/><path d="M40 67H160" stroke="${teal}" stroke-width="4"/>`;
   m+=text(40,43,22,'J / R',white,face,700);
   m+=text(660,43,18,'ATLANTA  /  REMOTE',muted,face,400,'text-anchor="end" letter-spacing="1"');
@@ -49,7 +49,7 @@ async function main() {
   m+='<path d="M40 586H660" stroke="#33454e"/>';
   m+=text(40,634,26,'Cloud Security Architect',white);
   m+=text(40,684,19,'CISSP  /  AWS SOLUTIONS ARCHITECT  /  AZURE ADMINISTRATOR',teal,face,700,'letter-spacing="0.5" xml:space="preserve"');
-  await save('header-mobile',svg(700,730,'Jermaine Ragsdale — Cloud Security Architect. CISSP, AWS Certified Solutions Architect, Microsoft Certified Azure Administrator. Cloud and AI security across AWS, Azure and Google Cloud.',m));
+  await save('header-mobile-v2',svg(700,730,'Jermaine Ragsdale — Cloud Security Architect. CISSP, AWS Certified Solutions Architect, Microsoft Certified Azure Administrator. Cloud and AI security across AWS, Azure and Google Cloud.',m));
   const cards=[
     ['agent-gateway','01','AGENT SECURITY','Agent Tool Gateway',['A policy boundary between AI agents','and the tools they can invoke.'],'PYTHON  /  POLICY ENFORCEMENT'],
     ['vertex-guardrails','02','GOOGLE CLOUD + AI','Vertex AI Guardrails',['Model access, workload identity,','network boundaries and audit controls.'],'TERRAFORM  /  GCP  /  AI CONTROLS'],
