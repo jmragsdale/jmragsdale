@@ -1,7 +1,7 @@
 <a href="https://www.jmragsdale.com">
   <picture>
   <source media="(max-width: 600px)" srcset="assets/profile/header-mobile-v2.png">
-  <img src="assets/profile/header-v2.png" width="1440" alt="Jermaine Ragsdale — Cloud Security Architect. CISSP, AWS Certified Solutions Architect, Microsoft Certified Azure Administrator. Cloud and AI security, identity, policy and infrastructure automation across AWS, Azure and Google Cloud.">
+  <img src="assets/profile/header-v3.png" width="1440" alt="Jermaine Ragsdale — CISSP, AWS Certified Solutions Architect, Microsoft Certified Azure Administrator. Cloud and AI security, identity, policy and infrastructure automation across AWS, Azure and Google Cloud.">
   </picture>
 </a>
 
